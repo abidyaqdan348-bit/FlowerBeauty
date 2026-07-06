@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Login simulasi FlowerBeauty untuk pelanggan dan admin pada website statis.">
+  <title>Login Simulasi | FlowerBeauty</title>
+  <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css"><link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="site-shell">
+  <header id="site-nav"></header>
+  <main>
+    <section class="page-hero"><div class="container"><span class="eyebrow">Login Simulasi</span><h1 class="display-5 mt-2">Masuk ke FlowerBeauty.</h1><p class="lead text-muted-soft">Gunakan form simulasi. Tidak ada data yang dikirim ke server.</p></div></section>
+    <section class="section">
+      <div class="container"><div class="row justify-content-center"><div class="col-lg-6"><div id="login-alert"></div><form class="soft-panel p-4 p-lg-5 needs-validation" data-simulated data-alert-target="#login-alert" novalidate>
+        <div class="mb-3"><label class="form-label" for="email">Email</label><input class="form-control" id="email" type="email" placeholder="admin@flowerbeauty.local" required><div class="invalid-feedback">Email valid wajib diisi.</div></div>
+        <div class="mb-3"><label class="form-label" for="password">Password</label><input class="form-control" id="password" type="password" minlength="6" placeholder="Minimal 6 karakter" required><div class="invalid-feedback">Password minimal 6 karakter.</div></div>
+        <button class="btn btn-primary w-100" type="submit">Login Simulasi</button>
+        <p class="text-muted-soft small mt-3 mb-0">Untuk membuka dashboard admin, klik menu Admin setelah simulasi login.</p>
+      </form></div></div></div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script><script src="assets/js/data.js"></script><script src="assets/js/app.js"></script>
+  <script>initLayout('login'); initForms();</script>
+</body>
+</html>

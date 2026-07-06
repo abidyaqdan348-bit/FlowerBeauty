@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Checkout simulasi FlowerBeauty untuk data pengiriman, tanggal kirim, dan catatan kartu ucapan.">
+  <title>Checkout Simulasi | FlowerBeauty</title>
+  <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css"><link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="site-shell">
+  <header id="site-nav"></header>
+  <main>
+    <section class="page-hero"><div class="container"><span class="eyebrow">Checkout Simulasi</span><h1 class="display-5 mt-2">Lengkapi detail pengiriman.</h1><p class="lead text-muted-soft">Tidak ada pembayaran sungguhan. Form ini hanya simulasi untuk website statis.</p></div></section>
+    <section class="section">
+      <div class="container"><div id="checkout-alert"></div><div class="row g-4">
+        <div class="col-lg-7"><form id="checkout-form" class="soft-panel p-4 needs-validation" novalidate>
+          <div class="row g-3">
+            <div class="col-md-6"><label class="form-label" for="name">Nama lengkap</label><input class="form-control" id="name" required><div class="invalid-feedback">Nama wajib diisi.</div></div>
+            <div class="col-md-6"><label class="form-label" for="phone">Nomor WhatsApp</label><input class="form-control" id="phone" required><div class="invalid-feedback">Nomor WhatsApp wajib diisi.</div></div>
+            <div class="col-md-6"><label class="form-label" for="email">Email</label><input class="form-control" id="email" type="email" required><div class="invalid-feedback">Email valid wajib diisi.</div></div>
+            <div class="col-md-6"><label class="form-label" for="date">Tanggal kirim</label><input class="form-control" id="date" type="date" required><div class="invalid-feedback">Tanggal kirim wajib dipilih.</div></div>
+            <div class="col-12"><label class="form-label" for="address">Alamat lengkap</label><textarea class="form-control" id="address" rows="3" required></textarea><div class="invalid-feedback">Alamat wajib diisi.</div></div>
+            <div class="col-md-6"><label class="form-label" for="payment">Metode pembayaran</label><select class="form-select" id="payment" required><option value="">Pilih metode</option><option>Transfer Bank</option><option>E-wallet</option><option>Cash on Delivery</option></select><div class="invalid-feedback">Pilih metode pembayaran.</div></div>
+            <div class="col-md-6"><label class="form-label" for="note">Catatan kartu ucapan</label><input class="form-control" id="note" placeholder="Opsional"></div>
+          </div>
+          <button class="btn btn-primary mt-4" type="submit">Buat Pesanan Simulasi</button>
+        </form></div>
+        <div class="col-lg-5"><div class="soft-panel p-4"><h2 class="h4 mb-3">Ringkasan Pesanan</h2><div id="checkout-summary"></div></div></div>
+      </div></div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script><script src="assets/js/data.js"></script><script src="assets/js/app.js"></script>
+  <script>initLayout('checkout'); renderCheckout();</script>
+</body>
+</html>

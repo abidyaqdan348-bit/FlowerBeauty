@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FlowerBeauty adalah toko online bunga modern untuk buket mawar, tulip, lily, sunflower, hydrangea, dan rangkaian premium.">
+  <title>FlowerBeauty | Toko Online Bunga Elegan</title>
+  <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="site-shell">
+  <header id="site-nav"></header>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6">
+            <span class="eyebrow">Fresh flowers, elegant moments</span>
+            <h1 class="mt-3 mb-4">FlowerBeauty untuk setiap momen berharga.</h1>
+            <p class="lead text-muted-soft mb-4">Buket bunga segar dengan nuansa putih, cream, sage green, dan soft pink. Dirancang elegan, dikirim dengan perhatian.</p>
+            <div class="d-grid d-sm-flex gap-3 mb-5"><a class="btn btn-primary" href="katalog.html">Lihat Katalog</a><a class="btn btn-outline-primary" href="kontak.html">Hubungi Kami</a></div>
+            <div class="row g-3">
+              <div class="col-4 hero-stat"><strong class="d-block fs-4">8</strong><span class="small text-muted-soft">Produk pilihan</span></div>
+              <div class="col-4 hero-stat"><strong class="d-block fs-4">24h</strong><span class="small text-muted-soft">Pesan cepat</span></div>
+              <div class="col-4 hero-stat"><strong class="d-block fs-4">5.0</strong><span class="small text-muted-soft">Rating toko</span></div>
+            </div>
+          </div>
+          <div class="col-lg-6"><div class="hero-image"><img src="assets/img/site/hero-bouquet.jpg" alt="Buket bunga realistis FlowerBeauty"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="row align-items-end mb-4">
+          <div class="col-lg-7"><span class="eyebrow">Kategori Favorit</span><h2 class="display-6 mt-2">Pilih berdasarkan suasana.</h2></div>
+          <div class="col-lg-5 text-lg-end"><a class="btn btn-soft" href="katalog.html">Semua Produk</a></div>
+        </div>
+        <div class="d-flex flex-wrap gap-2">
+          <a class="category-chip" href="katalog.html?category=Mawar">Mawar</a>
+          <a class="category-chip" href="katalog.html?category=Tulip">Tulip</a>
+          <a class="category-chip" href="katalog.html?category=Lily">Lily</a>
+          <a class="category-chip" href="katalog.html?category=Sunflower">Sunflower</a>
+          <a class="category-chip" href="katalog.html?category=Hydrangea">Hydrangea</a>
+          <a class="category-chip" href="katalog.html?category=Wedding%20Bouquet">Wedding Bouquet</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="row align-items-end mb-4">
+          <div class="col-lg-7"><span class="eyebrow">Produk Unggulan</span><h2 class="display-6 mt-2">Rangkaian paling disukai.</h2></div>
+          <div class="col-lg-5 text-lg-end"><a class="btn btn-outline-primary" href="katalog.html">Jelajahi Katalog</a></div>
+        </div>
+        <div class="row g-4" id="featured-products"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4"><div class="soft-panel p-4 h-100"><h3 class="h5">Foto realistis</h3><p class="text-muted-soft mb-0">Setiap produk memakai foto bunga asli yang terang, bersih, dan relevan.</p></div></div>
+          <div class="col-md-4"><div class="soft-panel p-4 h-100"><h3 class="h5">Checkout mudah</h3><p class="text-muted-soft mb-0">Simulasi checkout ringkas dengan pilihan tanggal kirim dan catatan kartu ucapan.</p></div></div>
+          <div class="col-md-4"><div class="soft-panel p-4 h-100"><h3 class="h5">Siap deploy</h3><p class="text-muted-soft mb-0">Website statis memakai HTML, CSS, JavaScript, Bootstrap, dan data lokal.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pink">
+      <div class="container">
+        <div class="text-center mb-5"><span class="eyebrow">Testimoni</span><h2 class="display-6 mt-2">Kesan pelanggan.</h2></div>
+        <div class="row g-4" id="testimonials"></div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>initLayout('home'); renderFeaturedProducts(); renderTestimonials();</script>
+</body>
+</html>
